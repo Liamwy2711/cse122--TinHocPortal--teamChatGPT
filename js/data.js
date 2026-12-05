@@ -57,6 +57,7 @@ const ROLE_CONFIG = {
       ['HỌC TẬP', [
         ['dashboard','⌂','Tổng quan học tập'],
         ['lesson','▤','Học bài giảng'],
+        ['flashcards','▧','Flashcard ghi nhớ'],
         ['practice','⌘','Thực hành Word / Excel / PowerPoint'],
         ['quiz','☑','Làm bài kiểm tra']
       ]],

@@ -4,7 +4,7 @@
 1. Giải nén thư mục `TinHocPortal3`.
 2. Mở thư mục bằng Visual Studio Code.
 3. Mở `index.html` bằng Live Server hoặc trình duyệt.
-4. Chọn một trong 4 vai trò demo tại màn hình đăng nhập.
+4. Tại màn hình đăng nhập, có thể dùng một trong 3 tài khoản demo bên dưới nút đăng nhập; nhấn “Dùng thử” để tự điền thông tin.
 
 Dự án dùng HTML, CSS và JavaScript thuần, không cần cài thư viện hoặc chạy lệnh build.
 
@@ -28,7 +28,10 @@ Có 8 học phần, mỗi học phần gồm 3 chương và 9 bài học; tổng
 
 ## Dữ liệu và giới hạn demo
 - Tiến độ, góp ý, bài thực hành tự tạo, bài nộp và nhật ký được lưu trong LocalStorage.
-- Đăng nhập chỉ là chọn vai trò demo, chưa phải xác thực tài khoản.
+- Sinh viên có thể tự đăng ký tài khoản; biểu mẫu đăng ký chỉ tạo vai trò sinh viên.
+- Giảng viên và quản trị viên không có chức năng tự đăng ký. Bản demo cung cấp sẵn tài khoản cho cả ba vai trò để người chấm có thể kiểm tra các không gian.
+- Tài khoản demo: Sinh viên `student@tinhocportal.vn` / `Student@123`; Giảng viên `teacher@tinhocportal.vn` / `Teacher@123`; Quản trị viên `admin@tinhocportal.vn` / `Admin@123`.
+- Đăng nhập kiểm tra email và mật khẩu trong LocalStorage, chỉ là xác thực mô phỏng phía trình duyệt; không dùng cho môi trường thực tế.
 - Tệp nộp chỉ ghi nhận tên tệp; chưa tải nội dung tệp lên máy chủ.
 - Dữ liệu lớp và số liệu minh họa không đại diện cho dữ liệu thật.
 - Bản demo chưa có backend, cơ sở dữ liệu tập trung hoặc phân quyền an toàn phía máy chủ.
@@ -52,3 +55,16 @@ Có 8 học phần, mỗi học phần gồm 3 chương và 9 bài học; tổng
 - Có thao tác xem hồ sơ năng lực từng sinh viên (tiến độ, điểm trắc nghiệm, điểm thực hành, điểm trung bình và nội dung cần cải thiện).
 - Quản trị viên khi tạo tài khoản nhập họ tên, lớp và vai trò; hệ thống tự sinh mã 5 chữ số từ tên + lớp, tự kiểm tra trùng mã và chọn mã kế tiếp nếu bị trùng.
 - Các số liệu năng lực ban đầu là dữ liệu minh họa lưu trong mã nguồn demo; chưa phải dữ liệu từ máy chủ hay lớp học thật.
+
+
+## Tính năng Flashcard ghi nhớ (bản 3.7)
+
+- Sinh viên mở mục **Flashcard ghi nhớ** trên thanh điều hướng.
+- Chọn một trong 8 học phần để ôn tập. Mỗi bài học có thẻ hỏi về kiến thức cốt lõi và ví dụ áp dụng, lấy từ nội dung bài giảng hiện có.
+- Nhấn vào thẻ để lật xem đáp án; sau đó chọn **Đã nhớ** hoặc **Cần ôn lại** và chuyển qua thẻ tiếp theo.
+- Trạng thái ghi nhớ được lưu trên trình duyệt bằng LocalStorage; thẻ đã nhớ lần đầu được cộng 2 XP.
+- Đây là tính năng demo phía trình duyệt, tiến độ flashcard chưa đồng bộ giữa các thiết bị hoặc tài khoản.
+
+### Tiến độ học tập theo từng tài khoản (bản 3.10)
+
+Tiến độ bài học, XP, trạng thái mở khóa chương, flashcard, lịch sử trắc nghiệm và trạng thái hoàn thành phòng thực hành được lưu riêng theo email của từng tài khoản sinh viên trên cùng trình duyệt. Khi đăng xuất và đăng nhập bằng sinh viên khác, hệ thống sẽ hiển thị tiến độ riêng của tài khoản đó. Dữ liệu vẫn được lưu cục bộ bằng LocalStorage; xóa dữ liệu trình duyệt sẽ làm mất dữ liệu demo.
