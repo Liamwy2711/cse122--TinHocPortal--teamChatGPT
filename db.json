@@ -1,0 +1,423 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Nguyễn An",
+      "email": "an.sv@example.edu.vn",
+      "role": "student",
+      "status": "active",
+      "createdAt": "2026-12-01T16:00:00.000Z",
+      "updatedAt": "2026-12-01T16:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "name": "Trần Minh Khoa",
+      "email": "khoa.sv@example.edu.vn",
+      "role": "student",
+      "status": "active",
+      "createdAt": "2026-12-01T16:00:00.000Z",
+      "updatedAt": "2026-12-01T16:00:00.000Z"
+    },
+    {
+      "id": 3,
+      "name": "Trần Minh Hà",
+      "email": "ha.gv@example.edu.vn",
+      "role": "teacher",
+      "status": "active",
+      "createdAt": "2026-12-01T16:00:00.000Z",
+      "updatedAt": "2026-12-01T16:00:00.000Z"
+    },
+    {
+      "id": 4,
+      "name": "Lê Thu Trang",
+      "email": "trang.gv@example.edu.vn",
+      "role": "teacher",
+      "status": "active",
+      "createdAt": "2026-12-01T16:00:00.000Z",
+      "updatedAt": "2026-12-01T16:00:00.000Z"
+    },
+    {
+      "id": 5,
+      "name": "Quản trị hệ thống",
+      "email": "admin@example.edu.vn",
+      "role": "admin",
+      "status": "active",
+      "createdAt": "2026-12-01T16:00:00.000Z",
+      "updatedAt": "2026-12-01T16:00:00.000Z"
+    }
+  ],
+  "chapters": [
+    {
+      "id": 1,
+      "courseId": "cs",
+      "title": "Nhập môn Tin học",
+      "order": 1,
+      "createdAt": "2026-12-01T16:00:00.000Z",
+      "updatedAt": "2026-12-01T16:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "courseId": "cs",
+      "title": "Cấu trúc máy tính",
+      "order": 2,
+      "createdAt": "2026-12-01T16:00:00.000Z",
+      "updatedAt": "2026-12-01T16:00:00.000Z"
+    },
+    {
+      "id": 3,
+      "courseId": "os",
+      "title": "Làm quen hệ điều hành",
+      "order": 1,
+      "createdAt": "2026-12-01T16:00:00.000Z",
+      "updatedAt": "2026-12-01T16:00:00.000Z"
+    },
+    {
+      "id": 4,
+      "courseId": "word",
+      "title": "Thao tác nền tảng",
+      "order": 1,
+      "createdAt": "2026-12-01T16:00:00.000Z",
+      "updatedAt": "2026-12-01T16:00:00.000Z"
+    },
+    {
+      "id": 5,
+      "courseId": "excel",
+      "title": "Bảng tính và công thức",
+      "order": 1,
+      "createdAt": "2026-12-01T16:00:00.000Z",
+      "updatedAt": "2026-12-01T16:00:00.000Z"
+    }
+  ],
+  "lessons": [
+    {
+      "id": 1,
+      "chapterId": 1,
+      "title": "Tin học trong đời sống",
+      "duration": 15,
+      "createdAt": "2026-12-01T16:00:00.000Z",
+      "updatedAt": "2026-12-01T16:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "chapterId": 1,
+      "title": "Lịch sử và thế hệ máy tính",
+      "duration": 15,
+      "createdAt": "2026-12-01T16:00:00.000Z",
+      "updatedAt": "2026-12-01T16:00:00.000Z"
+    },
+    {
+      "id": 3,
+      "chapterId": 2,
+      "title": "CPU và bộ nhớ",
+      "duration": 15,
+      "createdAt": "2026-12-01T16:00:00.000Z",
+      "updatedAt": "2026-12-01T16:00:00.000Z"
+    },
+    {
+      "id": 4,
+      "chapterId": 4,
+      "title": "Giao diện và thao tác tệp",
+      "duration": 20,
+      "createdAt": "2026-12-01T16:00:00.000Z",
+      "updatedAt": "2026-12-01T16:00:00.000Z"
+    },
+    {
+      "id": 5,
+      "chapterId": 5,
+      "title": "Workbook, Worksheet và ô",
+      "duration": 20,
+      "createdAt": "2026-12-01T16:00:00.000Z",
+      "updatedAt": "2026-12-01T16:00:00.000Z"
+    }
+  ],
+  "practices": [
+    {
+      "id": 1,
+      "title": "Định dạng văn bản trong Word",
+      "software": "Word",
+      "level": "Cơ bản",
+      "steps": [
+        "Chọn nội dung",
+        "Mở thẻ Home",
+        "Định dạng phông chữ",
+        "Căn đều hai lề"
+      ],
+      "createdAt": "2026-12-01T16:00:00.000Z",
+      "updatedAt": "2026-12-01T16:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "title": "Tạo bảng điểm trong Excel",
+      "software": "Excel",
+      "level": "Cơ bản",
+      "steps": [
+        "Tạo trang tính",
+        "Nhập dữ liệu",
+        "Dùng hàm SUM",
+        "Định dạng bảng"
+      ],
+      "createdAt": "2026-12-01T16:00:00.000Z",
+      "updatedAt": "2026-12-01T16:00:00.000Z"
+    },
+    {
+      "id": 3,
+      "title": "Tạo bài trình chiếu",
+      "software": "PowerPoint",
+      "level": "Cơ bản",
+      "steps": [
+        "Tạo slide",
+        "Chọn bố cục",
+        "Nhập nội dung",
+        "Chạy trình chiếu"
+      ],
+      "createdAt": "2026-12-01T16:00:00.000Z",
+      "updatedAt": "2026-12-01T16:00:00.000Z"
+    },
+    {
+      "id": 4,
+      "title": "Tạo mục lục tự động",
+      "software": "Word",
+      "level": "Trung bình",
+      "steps": [
+        "Gán Heading",
+        "Chọn References",
+        "Chèn mục lục",
+        "Cập nhật mục lục"
+      ],
+      "createdAt": "2026-12-01T16:00:00.000Z",
+      "updatedAt": "2026-12-01T16:00:00.000Z"
+    },
+    {
+      "id": 5,
+      "title": "Tạo biểu đồ dữ liệu",
+      "software": "Excel",
+      "level": "Trung bình",
+      "steps": [
+        "Chọn vùng dữ liệu",
+        "Insert Chart",
+        "Chọn loại biểu đồ",
+        "Định dạng biểu đồ"
+      ],
+      "createdAt": "2026-12-01T16:00:00.000Z",
+      "updatedAt": "2026-12-01T16:00:00.000Z"
+    }
+  ],
+  "submissions": [
+    {
+      "id": 1,
+      "userId": 1,
+      "practiceId": 1,
+      "fileName": "BaiTap_Word.docx",
+      "status": "submitted",
+      "score": null,
+      "feedback": "",
+      "createdAt": "2026-12-01T16:00:00.000Z",
+      "updatedAt": "2026-12-01T16:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "userId": 2,
+      "practiceId": 2,
+      "fileName": "BangDiem.xlsx",
+      "status": "graded",
+      "score": 9,
+      "feedback": "Trình bày tốt.",
+      "createdAt": "2026-12-01T16:00:00.000Z",
+      "updatedAt": "2026-12-01T16:00:00.000Z"
+    },
+    {
+      "id": 3,
+      "userId": 1,
+      "practiceId": 3,
+      "fileName": "Slide.pptx",
+      "status": "submitted",
+      "score": null,
+      "feedback": "",
+      "createdAt": "2026-12-01T16:00:00.000Z",
+      "updatedAt": "2026-12-01T16:00:00.000Z"
+    },
+    {
+      "id": 4,
+      "userId": 2,
+      "practiceId": 1,
+      "fileName": "Word_ThucHanh.docx",
+      "status": "graded",
+      "score": 8.5,
+      "feedback": "Đúng yêu cầu.",
+      "createdAt": "2026-12-01T16:00:00.000Z",
+      "updatedAt": "2026-12-01T16:00:00.000Z"
+    },
+    {
+      "id": 5,
+      "userId": 1,
+      "practiceId": 2,
+      "fileName": "Excel_BangDiem.xlsx",
+      "status": "submitted",
+      "score": null,
+      "feedback": "",
+      "createdAt": "2026-12-01T16:00:00.000Z",
+      "updatedAt": "2026-12-01T16:00:00.000Z"
+    }
+  ],
+  "quizzes": [
+    {
+      "id": 1,
+      "courseId": "cs",
+      "question": "Một byte bằng bao nhiêu bit?",
+      "options": [
+        "4",
+        "8",
+        "16",
+        "32"
+      ],
+      "answer": 1,
+      "explanation": "Một byte gồm 8 bit.",
+      "createdAt": "2026-12-01T16:00:00.000Z",
+      "updatedAt": "2026-12-01T16:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "courseId": "os",
+      "question": "Phần mở rộng .docx thuộc loại tệp nào?",
+      "options": [
+        "Word",
+        "Excel",
+        "PowerPoint",
+        "Ảnh"
+      ],
+      "answer": 0,
+      "explanation": ".docx là định dạng tài liệu Word.",
+      "createdAt": "2026-12-01T16:00:00.000Z",
+      "updatedAt": "2026-12-01T16:00:00.000Z"
+    },
+    {
+      "id": 3,
+      "courseId": "word",
+      "question": "Phím tắt lưu tài liệu là gì?",
+      "options": [
+        "Ctrl+S",
+        "Ctrl+P",
+        "Ctrl+Z",
+        "Ctrl+X"
+      ],
+      "answer": 0,
+      "explanation": "Ctrl+S lưu tài liệu.",
+      "createdAt": "2026-12-01T16:00:00.000Z",
+      "updatedAt": "2026-12-01T16:00:00.000Z"
+    },
+    {
+      "id": 4,
+      "courseId": "excel",
+      "question": "Hàm SUM dùng để làm gì?",
+      "options": [
+        "Tính tổng",
+        "Tính trung bình",
+        "Đếm chữ",
+        "Tìm nhỏ nhất"
+      ],
+      "answer": 0,
+      "explanation": "SUM cộng các giá trị số.",
+      "createdAt": "2026-12-01T16:00:00.000Z",
+      "updatedAt": "2026-12-01T16:00:00.000Z"
+    },
+    {
+      "id": 5,
+      "courseId": "ppt",
+      "question": "PowerPoint dùng chủ yếu để làm gì?",
+      "options": [
+        "Tạo bài trình chiếu",
+        "Soạn văn bản",
+        "Tính toán",
+        "Quản lý tệp"
+      ],
+      "answer": 0,
+      "explanation": "PowerPoint tạo bài trình chiếu.",
+      "createdAt": "2026-12-01T16:00:00.000Z",
+      "updatedAt": "2026-12-01T16:00:00.000Z"
+    }
+  ],
+  "softwareTitles": [
+    {
+      "id": 1,
+      "name": "Microsoft Word",
+      "category": "Soạn thảo văn bản",
+      "createdAt": "2026-12-01T16:00:00.000Z",
+      "updatedAt": "2026-12-01T16:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "name": "Microsoft Excel",
+      "category": "Bảng tính",
+      "createdAt": "2026-12-01T16:00:00.000Z",
+      "updatedAt": "2026-12-01T16:00:00.000Z"
+    },
+    {
+      "id": 3,
+      "name": "Microsoft PowerPoint",
+      "category": "Trình chiếu",
+      "createdAt": "2026-12-01T16:00:00.000Z",
+      "updatedAt": "2026-12-01T16:00:00.000Z"
+    },
+    {
+      "id": 4,
+      "name": "Windows",
+      "category": "Hệ điều hành",
+      "createdAt": "2026-12-01T16:00:00.000Z",
+      "updatedAt": "2026-12-01T16:00:00.000Z"
+    },
+    {
+      "id": 5,
+      "name": "Trình duyệt web",
+      "category": "Internet",
+      "createdAt": "2026-12-01T16:00:00.000Z",
+      "updatedAt": "2026-12-01T16:00:00.000Z"
+    }
+  ],
+  "quizAttempts": [
+    {
+      "id": 1,
+      "userId": 1,
+      "courseId": "cs",
+      "score": 8,
+      "total": 10,
+      "createdAt": "2026-12-01T16:00:00.000Z",
+      "updatedAt": "2026-12-01T16:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "userId": 2,
+      "courseId": "word",
+      "score": 9,
+      "total": 10,
+      "createdAt": "2026-12-01T16:00:00.000Z",
+      "updatedAt": "2026-12-01T16:00:00.000Z"
+    },
+    {
+      "id": 3,
+      "userId": 1,
+      "courseId": "excel",
+      "score": 7,
+      "total": 10,
+      "createdAt": "2026-12-01T16:00:00.000Z",
+      "updatedAt": "2026-12-01T16:00:00.000Z"
+    },
+    {
+      "id": 4,
+      "userId": 2,
+      "courseId": "os",
+      "score": 8.5,
+      "total": 10,
+      "createdAt": "2026-12-01T16:00:00.000Z",
+      "updatedAt": "2026-12-01T16:00:00.000Z"
+    },
+    {
+      "id": 5,
+      "userId": 1,
+      "courseId": "safe",
+      "score": 9,
+      "total": 10,
+      "createdAt": "2026-12-01T16:00:00.000Z",
+      "updatedAt": "2026-12-01T16:00:00.000Z"
+    }
+  ]
+}
